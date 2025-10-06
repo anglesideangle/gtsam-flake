@@ -1,0 +1,6 @@
+*
+
+!.gitignore
+!flake.nix
+!flake.lock
+!default.nix
